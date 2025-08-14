@@ -1,0 +1,5 @@
+LOGIN = 'puzachev_250405@gmail.com'
+PASSWORD = 'crazypsv41'
+INGREDIENT_DETAILS = 'Детали ингредиента'
+COUNT_INGREDIENT = '2'
+DEFAULT_ORDER_NUMBER = '9999'
