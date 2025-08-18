@@ -66,10 +66,7 @@ def prepare_for_order(browser, create_and_delete_user):
     constructor = ConstructorPage(browser)
     yield response, email, password, auth, order_feed_page, personal_account, constructor
 
-@pytest.fixture()
-def prepare_for_recovery_password(browser):
-    recovery_page = PasswordRecoveryPage(browser)
-    yield recovery_page
+
 
 @pytest.fixture()
 def prepare_for_personal_account(browser, create_and_delete_user):
