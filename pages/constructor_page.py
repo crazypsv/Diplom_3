@@ -99,6 +99,7 @@ class ConstructorPage(BasePage):
     def get_modal_order_text(self):
         return self.get_text_of_element(modal_order)
 
-    def wait_for_order_item(self, locator):
-        wait = WebDriverWait(self.browser, 10)
-        wait.until(EC.presence_of_element_located((By.XPATH, locator)))
+    def wait_for_order_item(self, xpath):
+
+        locator = (By.XPATH, xpath)
+        self.wait_for_element_presence(locator)

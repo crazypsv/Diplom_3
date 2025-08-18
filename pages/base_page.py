@@ -12,6 +12,10 @@ class BasePage:
         self.actions = ActionChains(self.browser)
         self.wait = WebDriverWait(self.browser, 20)
 
+    def wait_for_element_presence(self, locator, timeout=10):
+        wait = WebDriverWait(self.browser, timeout)
+        wait.until(EC.presence_of_element_located(locator))
+
     @allure.step('Общий метод для получения атрибута элемента')
     def get_attribute_of_element(self, locator, attribute):
         element = self.find(locator)
